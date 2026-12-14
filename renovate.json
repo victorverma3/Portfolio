@@ -4,6 +4,7 @@
     "schedule": ["before 6am on Monday"],
     "minimumReleaseAge": "7 days",
     "prConcurrentLimit": 5,
+    "labels": ["dependencies"],
     "packageRules": [
         {
             "description": "Automerge non-major updates once CI passes",
@@ -14,6 +15,10 @@
             "description": "Require manual review for major version bumps",
             "matchUpdateTypes": ["major"],
             "automerge": false
+        },
+        {
+            "matchManagers": ["npm"],
+            "addLabels": ["javascript"]
         }
     ]
 }

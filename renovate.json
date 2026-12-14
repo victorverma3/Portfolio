@@ -1,6 +1,19 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended"
-  ]
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": ["config:recommended", ":semanticCommits", "group:allNonMajor"],
+    "schedule": ["before 6am on Monday"],
+    "minimumReleaseAge": "7 days",
+    "prConcurrentLimit": 5,
+    "packageRules": [
+        {
+            "description": "Automerge non-major updates once CI passes",
+            "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+            "automerge": true
+        },
+        {
+            "description": "Require manual review for major version bumps",
+            "matchUpdateTypes": ["major"],
+            "automerge": false
+        }
+    ]
 }

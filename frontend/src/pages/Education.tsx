@@ -17,7 +17,7 @@ const gtInfo = [
     {
         subtitle: "Relevant Courses",
         bullets: [
-            "Machine Learning, Natural Language, Computer Vision, Graduate Algorithms.",
+            "Machine Learning, Natural Language Understanding, Computer Vision, Graduate Algorithms.",
         ],
     },
     {

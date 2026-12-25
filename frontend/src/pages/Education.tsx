@@ -12,6 +12,7 @@ const gtInfo = [
         bullets: [
             "Master of Science in Computer Science.",
             "Specialization in Machine Learning.",
+            "4.0 GPA",
         ],
     },
     {
